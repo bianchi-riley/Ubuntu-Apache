@@ -19,7 +19,7 @@ services:
     ports:
       - ${PORT}:80
     environment:
-      - DB_HOST=${STACK_DB_HOST}
+      - DB_HOST=db
       - DB_USER=${STACK_DB_USER}
       - DB_PASS=${STACK_DB_PASS}
       - DB_NAME=${STACK_DB_NAME}
